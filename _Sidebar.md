@@ -1,51 +1,46 @@
-## V2Root Core Wiki
+## V2Root Core
 
 - [Home](Home)
 - [Quick Start](Quick-Start)
 
-### Integration Guide
+### Fundamentals
 
-- [Architecture](Home#scope-and-architecture)
-- [Release Packages](Home#supported-release-packages)
-- [ABI and Memory](Home#abi-and-memory-ownership)
-- [Loading the Library](Home#loading-the-library)
-- [Lifecycle](Home#lifecycle-and-process-model)
+- [Architecture](Architecture)
+- [Installation](Installation-and-Packages)
+- [ABI and Memory](ABI-and-Memory-Ownership)
+- [Runtime Lifecycle](Runtime-Lifecycle)
 
-### API Reference
+### APIs
 
-- [Memory and Status](Home#freecstring)
-- [Logging](Home#setlogoutput)
-- [Start and Stop](Home#start)
-- [Validation](Home#validateconfig)
-- [Latency](Home#testlatency)
-- [Traffic and Speed](Home#gettotaltraffics)
-- [Geo Assets](Home#updategeoassets)
-- [Version Metadata](Home#getversioninfo)
-- [URI Parsers](Home#parse)
-- [JSON to Share URI](Home#jsontoconfigstring)
+- [Logging](Logging-API)
+- [Validation](Configuration-Validation)
+- [Latency](Latency-Testing)
+- [Statistics](Traffic-Statistics)
+- [Geo Assets](Geo-Asset-Management)
+- [Version Metadata](Build-and-Version-Metadata)
+- [URI Parsers](URI-Parsers)
+- [JSON to URI](JSON-to-Share-URI)
 
 ### Configuration
 
-- [Parser Schema](Home#parser-input-schema)
-- [Configuration Examples](Home#configuration-examples)
-- [Routing Rules](Home#routing-actions)
-- [Transports](Home#supported-transport-data)
+- [Parser Options](Parser-Options)
+- [Routing and DNS](Routing-and-DNS)
+- [Transports](Transport-Support)
 
-### Language Examples
+### Languages
 
-- [Python](Home#python-ctypes)
-- [C#](Home#c-pinvoke)
-- [Dart and Flutter](Home#dart--flutter-ffi)
-- [C++](Home#c-raii-wrapper)
+- [C and C++](C-and-Cpp-Integration)
+- [Python](Python-Integration)
+- [C#](CSharp-Integration)
+- [Dart and Flutter](Dart-and-Flutter-Integration)
 
 ### Production
 
-- [Thread Safety](Home#concurrency-and-thread-safety)
-- [Error Handling](Home#error-handling)
-- [Logging](Home#logging-and-observability)
-- [Security](Home#security-guidance)
-- [Production Checklist](Home#production-integration-checklist)
-- [Compatibility](Home#compatibility-policy)
+- [Thread Safety](Thread-Safety)
+- [Error Handling](Error-Handling)
+- [Security](Security)
+- [Checklist](Production-Checklist)
+- [Compatibility](Compatibility-Policy)
 
 ---
 
